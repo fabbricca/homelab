@@ -56,7 +56,7 @@ spec:
       containers:
         - name: mapgen
           # Written by Flux image automation (image-automation.yaml): repo:tag@digest.
-          image: fabbricca/igris-server:0.20.0@sha256:2401d83fe802bf89c29bbce0438d1379d62753cc1272f8c23078c0214fc471ff # {"$imagepolicy": "igris:igris-server"}
+          image: fabbricca/igris-server:0.21.0@sha256:719d99518a9de0b544a6709503dd2a42aed9fc0ba4c426f1991d6264dde71d6f # {"$imagepolicy": "igris:igris-server"}
           imagePullPolicy: IfNotPresent
           command: ["igris-mapgen"]
           env:
